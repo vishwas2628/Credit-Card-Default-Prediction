@@ -4,7 +4,7 @@ This project asks: **using a client's credit and repayment history through Septe
 
 ## Data
 
-`acme_bank_data_v2.csv` contains a local version of the [UCI Default of Credit Card Clients dataset](https://archive.ics.uci.edu/dataset/350/default%2Bof%2Bcredit%2Bcard%2Bclients) by I-Cheng Yeh. The target is `default payment next month` (`1` = default, `0` = no default). The accompanying `acme_bank_data_dictionnary.csv` describes the columns. Some input values are missing in the local CSV; the target is complete.
+`UCI_Credit_Card.csv` contains a local version of the [UCI Default of Credit Card Clients dataset](https://archive.ics.uci.edu/dataset/350/default%2Bof%2Bcredit%2Bcard%2Bclients) by I-Cheng Yeh. The target is `default payment next month` (`1` = default, `0` = no default).
 
 ## Run
 
@@ -18,7 +18,7 @@ python -m ipykernel install --user --name credit-default --display-name "Credit 
 jupyter lab
 ```
 
-Open `Credit_card_default_prediction.ipynb`, choose the `Credit Default` kernel, and run all cells from the top. The notebook expects `acme_bank_data_v2.csv` in the current working directory.
+Open `Credit_card_default_prediction.ipynb`, choose the `Credit Default` kernel, and run all cells from the top. The notebook expects `UCI_Credit_Card.csv` in the current working directory.
 
 ## Method and result
 
